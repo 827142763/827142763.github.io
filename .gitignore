@@ -1,0 +1,20 @@
+# Dependencies and build output
+node_modules/
+dist/
+build/
+
+# Local environment and credentials
+.env
+.env.*
+!.env.example
+
+# Draft pages are not part of the public site
+*-draft.html
+
+# Editor, AI, and operating-system files
+.vscode/
+.idea/
+.codex/
+.claude/
+.DS_Store
+Thumbs.db
