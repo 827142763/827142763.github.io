@@ -268,6 +268,102 @@ h3 {
   max-width: 760px;
 }
 
+.section-actions {
+  margin-top: 28px;
+}
+
+.article-index-hero {
+  max-width: 920px;
+  padding-top: 112px;
+  padding-bottom: 68px;
+}
+
+.article-index-hero h1 {
+  max-width: 860px;
+  font-size: clamp(48px, 7vw, 88px);
+}
+
+.article-index-lead {
+  max-width: 720px;
+  color: var(--muted);
+  font-size: clamp(19px, 2.5vw, 26px);
+  line-height: 1.65;
+}
+
+.article-index-section {
+  padding-top: 58px;
+  padding-bottom: 58px;
+  border-top: 1px solid var(--line);
+}
+
+.article-index-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.article-index-grid-featured {
+  grid-template-columns: minmax(0, 1.3fr) repeat(2, minmax(0, 1fr));
+}
+
+.article-index-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 250px;
+  padding: 26px;
+  background: rgba(255, 255, 255, 0.82);
+  border: 1px solid var(--line);
+  box-shadow: 0 16px 48px rgba(28, 52, 39, 0.05);
+}
+
+.article-index-card-featured {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.98), rgba(238, 244, 239, 0.88));
+  border-color: rgba(35, 107, 80, 0.28);
+}
+
+.article-index-card h3 {
+  margin-bottom: 14px;
+  color: var(--accent-deep);
+  font-size: clamp(21px, 2.2vw, 28px);
+}
+
+.article-index-card h3 a:hover {
+  color: var(--accent);
+}
+
+.article-index-card p:not(.story-label) {
+  margin-bottom: 20px;
+  color: var(--muted);
+}
+
+.article-index-card .inline-link {
+  margin-top: auto;
+}
+
+.article-index-closing {
+  max-width: 820px;
+  padding: 48px;
+  color: #fff;
+  background: #183b2f;
+  border: 0;
+}
+
+.article-index-closing h2,
+.article-index-closing p {
+  color: #fff;
+}
+
+.article-index-closing p:not(.section-kicker) {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 18px;
+}
+
+.article-index-closing .button-primary {
+  color: var(--accent-deep);
+  background: #fff;
+  border-color: #fff;
+}
+
 .section-heading p:last-child {
   color: var(--muted);
   font-size: 18px;
@@ -1610,6 +1706,8 @@ h3 {
 
   .timeline,
   .cards,
+  .article-index-grid,
+  .article-index-grid-featured,
   .reading-path-grid,
   .product-reason-grid,
   .product-entry-grid,
@@ -1772,5 +1870,14 @@ h3 {
 
   .article-hero {
     padding-top: 48px;
+  }
+
+  .article-index-hero {
+    padding-top: 64px;
+    padding-bottom: 48px;
+  }
+
+  .article-index-closing {
+    padding: 30px 24px;
   }
 }
